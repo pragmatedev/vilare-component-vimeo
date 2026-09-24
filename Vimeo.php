@@ -3,7 +3,7 @@ namespace Vilare\Components;
 
 use Vilare\Core\Components\Component;
 
-class Background extends Component
+class Vimeo extends Component
 {
     public function __construct(
         int $image = 0,
@@ -13,8 +13,8 @@ class Background extends Component
         bool $absolute = false,
     )
     {
-        $this->setId('background');
-        $this->setTitle('Background');
+        $this->setId('vimeo');
+        $this->setTitle('Vimeo');
         $this->setSchema(
             [
                 'image' => 'required|integer',

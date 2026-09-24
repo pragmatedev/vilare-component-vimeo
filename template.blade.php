@@ -1,9 +1,9 @@
 <div
     {{
         $attributes
-            ->class(['component-background', '-static' => !$absolute, '-absolute' => $absolute])
+            ->class(['component-vimeo', '-static' => !$absolute, '-absolute' => $absolute])
             ->merge([
-                'x-data' => 'component_background',
+                'x-data' => 'component_vimeo',
                 'data-video' => $video,
                 'data-caption' => __('Video player', 'vilare'),
                 'data-autoplay' => $autoplay ? 'true' : 'false',
@@ -12,13 +12,13 @@
             ])
     }}
 >
-    <div class="component-background__image">
+    <div class="component-vimeo__image">
         {!! wp_get_attachment_image($image, 'large', false) !!}
     </div>
 
     <div
         x-ref="player"
-        class="component-background__video"
+        class="component-vimeo__video"
         :class="{ '-controls-visible': !autoplay }"
     ></div>
 </div>

@@ -1,5 +1,5 @@
 document.addEventListener('alpine:init', () => {
-  window.Alpine.data('component_background', () => {
+  window.Alpine.data('component_vimeo', () => {
     let player = null;
     let observer = null;
 
